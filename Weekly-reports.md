@@ -1,4 +1,9 @@
-# WEEK 1  (11/03/2019 - 17/03/2019)
+## WEEK 1  (04/03/2019 - 10/03/2019)
+...
+
+***
+
+## WEEK 2  (11/03/2019 - 17/03/2019)
 
 * We formed the group consisting of :
 Adelajda Rami, Borana Begaj, Lorika Bercaka, Erjon Halili and Anxhela Kastrati.
@@ -9,5 +14,24 @@ Adelajda Rami, Borana Begaj, Lorika Bercaka, Erjon Halili and Anxhela Kastrati.
 * Initial roles were assigned:
  1. Team Captain: Anxhela Kastrati.
  1. Moderator: Borana Begaj.
+
+***
+
+## WEEK 3  (18/03/2019 - 24/03/2019)
+
+* We had 2 meetings during this week. All group members participated and collaborated.<br>
+* An initial contact with the chosen company (Skenderbeu Winery) was done.<br>
+* We discussed some ideas that could be done to improve the company's efficiency in different areas.<br>
+* Members got familiar with github.<br>
+* Planned some of the tasks for next week.<br>
+
+***
+
+
+
+
+
+
+
 
 
