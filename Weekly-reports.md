@@ -1,6 +1,5 @@
 ## WEEK 1  (04/03/2019 - 10/03/2019)
-...
-
+( Nothing to show since it was the introduction week.)
 ***
 
 ## WEEK 2  (11/03/2019 - 17/03/2019)
