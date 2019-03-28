@@ -6,7 +6,7 @@
 
 
 # Week 2
- - I was chosen as the group's moderator.
+ - I was chosen as the group's recorder.
  - Created my personal github account.
  - Wrote the report for our first meeting as a team.
  - Proposed some ideas for our project.
