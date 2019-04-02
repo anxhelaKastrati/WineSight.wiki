@@ -25,11 +25,17 @@ Adelajda Rami, Borana Begaj, Lorika Bercaka, Erjon Halili and Anxhela Kastrati.
 * Planned some of the tasks for next week.<br>
 
 ***
+## WEEK 4 (25/03/2019 - 31/03/2019)
 
-
-
-
-
+We discussed that within the week we should have finished the functional requirement document.
+We discussed how we will divide our work:
+1.  Borana will work with Executive summary.
+1.  Lorika has been assigned with Product/Service Description.
+1.  Anxhela and Adelajda will work on requirments.
+1.  Erjoni will work on the designing and documentation of the sketches.
+<br>
+We planned the time and place for our next meeting.
+<hr>
 
 
 
