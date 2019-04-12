@@ -21,3 +21,8 @@
 * Divided some task for the following meetings and work.
 
 ***
+## Week 4
+
+* As the team leader i assigned the parts of the document that each member of the group has to complete.(in accordance with the group members)
+* Regarding my part(Requirements): I completed this section of the first draft with Adelajda.
+* We worked together on Functional requirements and Non-functional requirements(we took the version of the doc. not the version of the PowerPoint)
