@@ -1,3 +1,5 @@
+
+***
 # Week 1
 
 ( Nothing to show because it was introduction week.)
@@ -24,3 +26,10 @@
    their problems.
  
  
+***
+
+
+# Week 4
+ - For the first draft of our project my part was only working on the executive summary, while identifying the key points of our software.
+ - Keeping records of the meeting we held this week.
+ - In the meeting i gave suggestions when my opinion was asked and when we discussed about the designing of the sketches. 
