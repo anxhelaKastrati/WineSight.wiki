@@ -54,6 +54,11 @@ three cases.
 We also decided that after the  midterms we would start writing the proper nonfunctional requirements (powerPoint slide 13 format)
 and conclude the second draft with the scenarios and use cases part.
 
+## WEEK 7 (15/04/2019 - 21/04/2019)
+Midterms week.
+No meetings were held.
+No progress was made since we had exams.
+
 
 
 
