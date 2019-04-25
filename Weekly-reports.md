@@ -40,6 +40,23 @@ This week we finished our assigned parts(presented above).<br>
 We planned the time and place for our next meeting.
 <hr>
 
+## WEEK 5 (01/04/2019 - 07/04/2019)
+
+As a group we finished the first draft, printed and delivered the document. 
+The SElab assignemnt was given during the lab hours and we discussed about the exercises related to this assignment.
+We had one meeting during this week.
+No particular progress on the project was made since we had other assignments.
+
+##  WEEK 6 (08/04/2019 - 14/04/2019)
+We had two meetings during this week. In both of this meetings we solved the SELAB exercises. Our focus shifted to this assignment since it would be helpful for the exam and for the diagrams part of the project.
+We worked as a group for all
+three cases.
+We also decided that after the  midterms we would start writing the proper nonfunctional requirements (powerPoint slide 13 format)
+and conclude the second draft with the scenarios and use cases part.
+
+
+
+
 
 
 
