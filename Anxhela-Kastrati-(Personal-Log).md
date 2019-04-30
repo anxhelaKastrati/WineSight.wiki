@@ -26,3 +26,17 @@
 * As the team leader i assigned the parts of the document that each member of the group has to complete.(in accordance with the group members)
 * Regarding my part(Requirements): I completed this section of the first draft with Adelajda.
 * We worked together on Functional requirements and Non-functional requirements(we took the version of the doc. not the version of the PowerPoint)
+
+## Week 5
+* We printed and delivered the document (first draft).
+* During the lab hours we were given another assignment.
+* I assigned a meeting to look at this exercises and to get an idea on how to solve them.
+
+
+## Week 6
+* We held 2 meetings during this week, in both of them we solved and finished the SELAB exercises.
+* I gave my contribution( drew uses cases, completed the tables, ideas for solutions etc).
+
+# Midterms Week 
+
+
