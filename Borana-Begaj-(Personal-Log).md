@@ -32,4 +32,26 @@
 # Week 4
  - For the first draft of our project my part was only working on the executive summary, while identifying the key points of our software.
  - Keeping records of the meeting we held this week.
- - In the meeting i gave suggestions when my opinion was asked and when we discussed about the designing of the sketches. 
+ - In the meeting i gave suggestions when my opinion was asked and when we discussed about the designing of the sketches.
+
+
+
+***
+
+
+# Week 5
+ - Printed the document required( first draft ) and delivered the document with other team members.
+ - During the lab hours we were given other assignments which needed to be solved.
+
+
+
+***
+
+# Week 6
+ - We had 2 meetings this week so we could solve the SELAB exercises. I kept records on both of those meetings.
+ - Gave my contribution on the assignment. Helped with user cases, gave ideas for solutions and completing the tables.
+
+
+***
+
+# Midterms Week
