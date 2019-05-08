@@ -59,6 +59,28 @@ Midterms week.
 No meetings were held.
 No progress was made since we had exams.
 
+## WEEK 8 (22/04/2019 - 28/04/2019)
+Post Midterms week.
+No meetings were held.
+We communicated through whatsapp.
+We covered some points regarding the project:
+* set the date for the next meeting.
+* discussed possible scenarios or use cases
+* gave some general ideas regarding the diagrams.
+
+## WEEK 9 (29/04/2019 - 05/05/2019)
+We had one meeting during this week.
+Tasks were assigned for each member of the group:
+* Anxhela and Adelajda will continue their work with requirements, this time
+they will work on non-functional requirements. They also will do the
+diagrams.
+* Lorika, Borana and Erjoni will work on user cases and
+scenarios.
+
+
+
+
+
 
 
 
