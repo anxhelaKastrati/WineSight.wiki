@@ -35,4 +35,4 @@
 - I helped in solution of exercises in ( giving ideas for solution, drew cases etc).
 
 ***
-# Miterms Week
+# Midterms Week
