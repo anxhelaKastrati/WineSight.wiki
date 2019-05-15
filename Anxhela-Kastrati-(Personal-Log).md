@@ -39,4 +39,22 @@
 
 # Midterms Week 
 
+## Week 8
+No real progress was made.
+
+## Week 9
+* I divided the tasks for the second draft.
+* Adelajda and I will work on non-functional requirements and some of the diagrams.
+* I organized the meeting.
+* Set the objectives for the draft.
+
+## Week 10
+I  will work on:
+* Class diagrams
+* Data Flow diagrams
+* Deployment diagrams
+* Entity Relationship diagrams
+* Sequence diagrams.
+
+
 
