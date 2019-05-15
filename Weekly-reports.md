@@ -77,6 +77,20 @@ diagrams.
 * Lorika, Borana and Erjoni will work on user cases and
 scenarios.
 
+## WEEK 10 (06/05/2019- 12/05/2019)
+We has one meeting during this week
+Discussions and task assigned:
+
+1- Adelajda and Anxhela will continue their work with non- functional requirements. 
+In the diagrams section of our draft 
+ * Adelajda will work on Activity diagrams,Collaboration diagrams and State diagram,
+* while Anxhela will work on Class diagrams, Data Flow diagrams, Deployment diagrams, Entity Relationship diagrams, Sequence diagrams.
+
+2- Borana and Lorika will work on user cases and scenarios. 
+* Borana will do the Object diagrams and 
+* Lorika will do the Component diagrams.
+
+ 3- Erjoni will work on user cases.
 
 
 
