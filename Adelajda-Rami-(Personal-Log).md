@@ -43,7 +43,14 @@
  - We communicate with each other in Whats App group. 
 ***
 # Week 9
-- Anxhela and I work with Diagrams.
-- I work with Activity, State and collaboration diagrams.
-- I also worked with Non-Functional Requirements (based on version of PowerPoint) 
- 
+- After Anxhela divided the task for second draft her and I will work with Diagrams and Non-Functional Requirements.
+
+***
+
+ # Week 10
+
+- I will work on:
+    - Activity diagrams
+    - State diagrams
+    - Collaboration diagrams
+    - Non-Functional requirement (based on version of the PowerPoint.)
