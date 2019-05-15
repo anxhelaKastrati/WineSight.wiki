@@ -20,7 +20,7 @@
 # Week 4
 
 - I worked at part of Requirements with Anxhela.
-- We worked on Functional requirements and Non-Functional requirements (based on verson of the doc. not of the PowerPoint).
+- We worked on Functional requirements and Non-Functional requirements (based on version of the doc. not of the PowerPoint).
 
 ***
 # Week 5
@@ -30,9 +30,20 @@
 
 
 ***
-# week 6
+# Week 6
 - We have 2 meetings this week , in both of them we sole the SELAB exercises.
 - I helped in solution of exercises in ( giving ideas for solution, drew cases etc).
 
 ***
 # Midterms Week
+
+***
+# Week 8
+ - In this week we don't have meetings.
+ - We communicate with each other in Whats App group. 
+***
+# Week 9
+- Anxhela and I work with Diagrams.
+- I work with Activity, State and collaboration diagrams.
+- I also worked with Non-Functional Requirements (based on version of PowerPoint) 
+ 
