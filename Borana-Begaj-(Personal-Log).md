@@ -52,6 +52,54 @@
  - Gave my contribution on the assignment. Helped with user cases, gave ideas for solutions and completing the tables.
 
 
+
 ***
 
 # Midterms Week
+
+
+
+***
+
+# Week 8
+- Gave some ideas about possible scenarios,user cases and diagrams.
+- We had on meeting and i worked on the report for that meeting.
+
+
+
+***
+
+# Week 9
+
+- I had to work on user cases and scenarios. 
+- Wrote the meeting report.
+
+
+
+***
+
+# Week 10
+
+- I had to work on:
+
+ 1) Scenarios: Specialist generates report;
+               HR deletes an employee;
+               HR updates an employee;
+               HR creates an employee;
+               Sales Director updates inventory;
+               Users update their page;
+               BOD views profile;
+               HR views employee's profile;
+               Sales Director adds supplier;
+               Sales Director deletes supplier;
+               Sales Director updates supplier.
+
+
+
+ 2) User cases: worked on user cases for my corresponding scenarios.
+
+
+ 3) It was later on decided that we would also work on diagrams. I had to work on Object diagram.
+
+
+- We had one meeting this week, I wrote the meeting report.
