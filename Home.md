@@ -33,3 +33,7 @@ Discussing and analyzing different solutions.
 
 MIDTERMS WEEK 
 ***
+
+WEEK 7
+***
+Nothing 
