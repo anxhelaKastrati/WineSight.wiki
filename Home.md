@@ -34,6 +34,10 @@ Discussing and analyzing different solutions.
 MIDTERMS WEEK 
 ***
 
-WEEK 7
+WEEK 8
 ***
 Nothing 
+
+WEEK 9
+***
+I had to work on user cases 
