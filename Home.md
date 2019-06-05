@@ -25,3 +25,8 @@ WEEK 5
 ***
 Printed the document required( first draft ).
 During the lab hours we were given other assignments .
+
+WEEK 6
+***
+We had 2 meetings this week so we could solve the SELAB exercises.
+Discussing and analyzing different solutions.
