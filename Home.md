@@ -30,3 +30,6 @@ WEEK 6
 ***
 We had 2 meetings this week so we could solve the SELAB exercises.
 Discussing and analyzing different solutions.
+
+MIDTERMS WEEK 
+***
