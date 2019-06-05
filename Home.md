@@ -8,9 +8,15 @@ WEEK 2
 I was chosen as the group's recorder.
 Created my personal github account.
 Proposed some project names
-Voted for the group leader and recorder
+
 
 WEEK 3
 ***
 Searched the company we had chosen and gathered some information about the company.
 Gave some ideas during the meetings.
+
+WEEK 4
+***
+For the first draft of our project my part was only working on the  designing and documentation of the sketches.
+Discussed the work with the group members
+Discussed on the next work to be done
