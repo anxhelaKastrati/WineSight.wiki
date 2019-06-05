@@ -20,3 +20,8 @@ WEEK 4
 For the first draft of our project my part was only working on the  designing and documentation of the sketches.
 Discussed the work with the group members
 Discussed on the next work to be done
+
+WEEK 5
+***
+Printed the document required( first draft ).
+During the lab hours we were given other assignments .
