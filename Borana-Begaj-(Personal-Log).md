@@ -1,5 +1,7 @@
 
 ***
+
+***
 # Week 1
 
 ( Nothing to show because it was introduction week.)
@@ -103,3 +105,45 @@
 
 
 - We had one meeting this week, I wrote the meeting report.
+
+
+***
+
+# Week 11
+
+- Made the necessary changes in order to improve my previous work.
+- Held record on our weekly meeting and posted it in github.
+- Started working on the code briefly with the other team members.
+
+
+***
+
+# Week 12
+
+- I started working with my assigned coding part.
+- Added and made changes on the work i had done before.
+- Helped with problems that had risen during our meeting.
+- Wrote report.
+
+
+***
+
+
+# Week 13
+
+
+- Kept record of our meetings.
+- In our code I was assigned to working on Sales Directors view and all other php files and tables in the database related 
+  with the user assigned to me.
+- I have been working on detailed designs.
+
+
+***
+
+# Week 14
+ 
+- I finished my work with the Sales Director view.
+- Made sure that all meeting reports were posted on github.
+- Checked the functionality of the project.
+- Tested the project.
+- Made slight changes.
